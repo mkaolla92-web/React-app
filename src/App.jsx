@@ -32,6 +32,7 @@ function App() {
           value={input}
           onChange={(e) => setInput(e.target.value)}
           placeholder="Add a new task"
+          onKeyDown={(e) => e.key === 'Enter' && addTask()}
         />
         <button onClick={addTask}>Add</button>
       </div>
