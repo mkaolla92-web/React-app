@@ -36,6 +36,7 @@ function App() {
         />
         <button onClick={addTask}>Add</button>
       </div>
+      {tasks.length === 0 && <p>No tasks yet — add one above!</p>}
       <ul>
         {tasks.map((task) => (
           <li key={task.id}>
