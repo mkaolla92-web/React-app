@@ -26,6 +26,7 @@ function App() {
   return (
     <div className="app">
       <h1>My To-Do List</h1>
+      <p>{tasks.filter((task) => !task.done).length} tasks remaining</p>
       <div className="input-row">
         <input
           type="text"
