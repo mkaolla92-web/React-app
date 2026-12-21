@@ -1,8 +1,19 @@
-# React + Vite
+React App
+
+""Make.fun Competition" (https://make.fun/badge/desk-spec-rego-20261218.svg)" (https://make.fun/bounty/desk-spec-rego-20261218)
+
+""Rank" (https://make.fun/badge/desk-spec-rego-20261218/mkaolla92-web/React-app/rank.svg)" (https://make.fun/bounty/desk-spec-rego-20261218)
+
+""Reward" (https://make.fun/badge/desk-spec-rego-20261218/mkaolla92-web/React-app/reward.svg)" (https://make.fun/bounty/desk-spec-rego-20261218)
+
+"View Make.fun Competition" (https://make.fun/bounty/desk-spec-rego-20261218)
+
+---# 
+React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
 
-Currently, two official plugins are available:
+Currently, two official p0lugins are available:
 
 - [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
 - [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
