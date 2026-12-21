@@ -1,14 +1,12 @@
-React App
+# React App
 
-""Make.fun Competition" (https://make.fun/badge/desk-spec-rego-20261218.svg)" (https://make.fun/bounty/desk-spec-rego-20261218)
+[![Make.fun Competition](https://make.fun/badge/desk-spec-rego-20261218.svg)](https://make.fun/bounty/desk-spec-rego-20261218)
 
-""Rank" (https://make.fun/badge/desk-spec-rego-20261218/mkaolla92-web/React-app/rank.svg)" (https://make.fun/bounty/desk-spec-rego-20261218)
+[![Rank](https://make.fun/badge/desk-spec-rego-20261218/mkaolla92-web/React-app/rank.svg)](https://make.fun/bounty/desk-spec-rego-20261218)
 
-""Reward" (https://make.fun/badge/desk-spec-rego-20261218/mkaolla92-web/React-app/reward.svg)" (https://make.fun/bounty/desk-spec-rego-20261218)
+[![Reward](https://make.fun/badge/desk-spec-rego-20261218/mkaolla92-web/React-app/reward.svg)](https://make.fun/bounty/desk-spec-rego-20261218)
 
-"View Make.fun Competition" (https://make.fun/bounty/desk-spec-rego-20261218)
-
----# 
+[View Make.fun Competition](https://make.fun/bounty/desk-spec-rego-20261218) 
 React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
